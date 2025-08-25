@@ -1,0 +1,63 @@
+<odoo>
+<record id="action_sale_order_archive">
+    <field name="name">Archive</field>
+    <field name="model">sale.order</field>
+    <field name="key2">client_action_multi</field>
+    <field name="value" eval="'ir.actions.server,' + str(ref('base.action_archive'))"/>
+</record>
+
+<record id="action_sale_order_unarchive">
+    <field name="name">Unarchive</field>
+    <field name="model">sale.order</field>
+    <field name="key2">client_action_multi</field>
+    <field name="value" eval="'ir.actions.server,' + str(ref('base.action_unarchive'))"/>
+</record>
+
+
+    <!-- Sales Orders -->
+
+
+    <!-- Quotations -->
+<!--    <record id="view_sale_order_filter_quotation_archived" model="ir.ui.view">-->
+<!--        <field name="name">sale.quotation.search.archived</field>-->
+<!--        <field name="model">sale.order</field>-->
+<!--        <field name="inherit_id" ref="sale.view_sale_order_filter_quotation"/>-->
+<!--        <field name="arch" type="xml">-->
+<!--            <search position="inside">-->
+<!--                <filter string="Archived" name="archived" domain="[('active','=',False)]"/>-->
+<!--            </search>-->
+<!--        </field>-->
+<!--    </record>-->
+
+
+
+    <record id="action_sale_order_archive">
+    <field name="name">Archive</field>
+    <field name="model">purchase.order</field>
+    <field name="key2">client_action_multi</field>
+    <field name="value" eval="'ir.actions.server,' + str(ref('base.action_archive'))"/>
+</record>
+
+<record id="action_sale_order_unarchive">
+    <field name="name">Unarchive</field>
+    <field name="model">purchase.order</field>
+    <field name="key2">client_action_multi</field>
+    <field name="value" eval="'ir.actions.server,' + str(ref('base.action_unarchive'))"/>
+</record>
+
+    <record id="action_sale_order_archive">
+    <field name="name">Archive</field>
+    <field name="model">mrp.production</field>
+    <field name="key2">client_action_multi</field>
+    <field name="value" eval="'ir.actions.server,' + str(ref('base.action_archive'))"/>
+</record>
+
+<record id="action_sale_order_unarchive">
+    <field name="name">Unarchive</field>
+    <field name="model">mrp.production</field>
+    <field name="key2">client_action_multi</field>
+    <field name="value" eval="'ir.actions.server,' + str(ref('base.action_unarchive'))"/>
+</record>
+
+
+</odoo>
